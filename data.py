@@ -390,9 +390,24 @@ COLLABORATE_DATA = {
     ],
 
     "past_collaborations": {
-        "status": "onboarding",
+        "status": "active",
         "message": "Our first partnerships are currently being formalized. This section will be updated as collaborations go live.",
-        "items": []
+        "items": [
+            {
+                "name": "AlgoZenith",
+                "tag": "CP & Tech Prep Partner",
+                "desc": "Partnered with AlgoZenith to co-host the Pan-India Inter NIT Code Wars competitive programming contest across all 31 NITs.",
+                "image": "images/AlgpZenith.jpeg",
+                "link": "https://maang.in/"
+            },
+            {
+                "name": "Sangam",
+                "tag": "Community Partner",
+                "desc": "A community of builders and learners connecting students through hands-on workshops, hackathons, and collaborative tech gatherings.",
+                "image": "images/sangam.webp",
+                "link": "https://sangam.ccwu.cc/"
+            }
+        ]
     },
 
     "faq": [

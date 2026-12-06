@@ -69,12 +69,27 @@
     <!-- ═══ PAST & ONGOING COLLABORATIONS ═══ -->
     <section class="section">
         <h2>Collaborations</h2>
+        <p>Firms, platforms, and communities we have partnered with.</p>
         {% if collaborate.past_collaborations['items'] %}
             <div class="team-container">
                 {% for item in collaborate.past_collaborations['items'] %}
                 <div class="team-card">
+                    {% if item.image %}
+                    <img src="{% if item.image.startswith('http') %}{{ item.image }}{% else %}/static/{{ item.image }}{% endif %}"
+                         alt="{{ item.name }} Logo"
+                         loading="lazy"
+                         decoding="async"
+                         style="object-fit: contain; background: #ffffff; padding: 8px;"
+                         onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name={{ item.name | urlencode }}&background=random&color=fff&size=200'">
+                    {% endif %}
+                    {% if item.tag %}
+                    <span class="role-badge">{{ item.tag }}</span>
+                    {% endif %}
                     <h3>{{ item.name }}</h3>
                     <p>{{ item.desc }}</p>
+                    {% if item.link %}
+                    <a href="{{ item.link }}" target="_blank" rel="noopener noreferrer" class="notice-detail-btn" style="font-size: 0.8rem; padding: 6px 15px; margin-top: auto; display: inline-block;">Visit Website →</a>
+                    {% endif %}
                 </div>
                 {% endfor %}
             </div>
