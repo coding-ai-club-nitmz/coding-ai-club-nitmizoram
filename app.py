@@ -53,7 +53,8 @@ csp = {
     'script-src': ["'self'", "'unsafe-inline'"],
     'style-src': ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"],
     'font-src': ["'self'", "https://fonts.gstatic.com"],
-    'img-src': ["'self'", "data:", "https://ui-avatars.com"]
+    'img-src': ["'self'", "data:", "https://ui-avatars.com"],
+    'connect-src': ["'self'", "https://*.vercel-analytics.com", "https://*.vercel-insights.com"]
 }
 talisman = Talisman(app, content_security_policy=csp, force_https=False)
 
